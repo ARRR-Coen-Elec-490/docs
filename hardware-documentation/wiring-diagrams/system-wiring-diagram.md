@@ -31,7 +31,7 @@ These two connections represent the breathing band sensor connections to the PCB
 <br>
 
 <div align="center">
-    <img src="./assets/band-wiring.png" alt="Breathing Band Wiring">
+    <img src="./assets/band-wiring.png" alt="Breathing Band Sensor Wiring">
 </div>
 
 <br>
@@ -39,6 +39,14 @@ These two connections represent the breathing band sensor connections to the PCB
 ### 3.4 SEN102
 
 The connection between PCB103 and SEN102 represents the body temperature sensor and the primary PCB.  Interestingly, the body temperature sensor chose for this project requires a simple, thin PCB for itself, so that the sensor may act as a probe.  As such, the body temperature sensor PCB will be fitted with a JST-PH-5P receptacle to match the 5 pins on the primary PCB side.
+
+<br>
+
+<div align="center">
+    <img src="./assets/body-temp-wiring.png" alt="Body Temperature Sensor Wiring">
+</div>
+
+<br>
 
 ### 3.5 SEN101
 
