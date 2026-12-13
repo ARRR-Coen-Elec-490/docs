@@ -24,9 +24,17 @@ The connection between PCB103 and POW101 represents the connection use for charg
 
 The connection between PCB103 and POW102 represents the connection between the primary PCB board and the LiPo battery used during post-exercise recovery sessions.  The connection on the side of the LiPo battery is fixed, represented by the black dot and the *Supplied Cable* tag.
 
-### 3.3 SEN105 & SEN106
+### 3.3 SEN105
 
 These two connections represent the breathing band sensor connections to the PCB, which are identical for both connections.  Similar to the LiPo battery, the connection is fixed on the breathing band sensor side.  Two wires are soldered to either end of the breathing band, and then soldered again to a JST-PH-2P connector on the PCB side.  These soldering points are represented as a *splice* (*i.e., a circle with an ex through it*).
+
+<br>
+
+<div align="center">
+    <img src="./assets/band-wiring.png" alt="Breathing Band Wiring">
+</div>
+
+<br>
 
 ### 3.4 SEN102
 
