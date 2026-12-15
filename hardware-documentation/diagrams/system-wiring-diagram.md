@@ -50,7 +50,7 @@ The connection between PCB103 and SEN102 represents the body temperature sensor 
 
 ### 3.5 SEN101
 
-The connection between PCB103 and SEN101 represents the SpO2/BPM PPG sensor connection.  Contrary to the body temperature sensor, the PPG sensor only has 4 pins.  As such, a cable assembly needs to be created in a way where the 4 used I2C pins will be routed correctly to the PPG sensor's 4 pins.  The fifth, unused wire will be removed, to ensure the fifth pin on the JST-PH-P5 plug connector of the cable assembly is dead.  In addition, the pin ordering for the senso chosen does ot follow the JST standard pin ordering, meaning that the cable assembly must be soldered carefully.  The pin orderings have been documented and a suggested cable assembly wiring has been given below.
+The connection between PCB103 and SEN101 represents the SpO2/BPM PPG sensor connection.  Contrary to the body temperature sensor, the PPG sensor only has 4 pins.  As such, a cable assembly needs to be created in a way where the 4 used I2C pins will be routed correctly to the PPG sensor's 4 pins.  The fifth, unused wire will be removed, to ensure the fifth pin on the JST-PH-P5 plug connector of the cable assembly is dead.  In addition, the pin ordering for the senso chosen does ot follow the JST standard pin ordering, meaning that the cable assembly must be soldered carefully.
 
 <br>
 
